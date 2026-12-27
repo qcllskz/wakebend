@@ -1,0 +1,8 @@
+ 30 Hz: first end frame 0.267 s out, 0.867 s back
+ 60 Hz: first end frame 0.250 s out, 0.850 s back
+120 Hz: first end frame 0.242 s out, 0.842 s back
+Re-trigger at 350 ms: boom 6.0059 -> 6.0059 m
+Track: 3361 poses, slip to 31.5 deg, jump 1.52 m, peak filtered eye lift 0.634 m
+Car marker: max |x-0.5| 0.000000, y 0.4710 to 0.6255 (16:9)
+Lowest of 8 chassis probes: y 0.9326 (top = 0, bottom = 1)
+PASS: 37417 assertions, C# only; no Unity or device results implied.
